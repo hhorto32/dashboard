@@ -1,2 +1,2 @@
-# dashboard
-Dashboard for Data Analytics
+# Dashboard
+[dashboard](dashboard.html)
