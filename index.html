@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Away Insights: Website Dashboard</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
 <style>
 :root{--bg:#F4F1EC;--card:#FFFFFF;--ink:#1A1517;--muted:#6B5F63;--line:#E6DED6;--accent:#7A1F2B;--soft:#F3E9EA;--track:#E8DEDF;--good:#2E8B57;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -39,6 +39,7 @@ h2{font-size:17px;margin:0 0 2px;letter-spacing:-.3px}
 .s{color:var(--muted);font-size:12px;margin:0 0 10px}
 .c6{grid-column:span 6}.c3{grid-column:span 3}.c7{grid-column:span 7}.c5{grid-column:span 5}
 .r2{height:206px;flex:none}
+.spacer{height:20px;flex:none}
 .r3{flex:1;min-height:0}
 .rank{display:flex;align-items:center;gap:14px;padding:8px 0;border-top:1px solid var(--line)}
 .rank b.n{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:13px;flex:none}
@@ -62,7 +63,7 @@ h2{font-size:17px;margin:0 0 2px;letter-spacing:-.3px}
 .leg em{margin-left:auto;font-style:normal;font-weight:600}
 table{width:100%;border-collapse:collapse}
 th{text-align:left;font-size:11px;letter-spacing:.5px;color:var(--muted);font-weight:500;padding:4px 8px;text-transform:uppercase}
-td{padding:7px 8px;border-top:1px solid var(--line);white-space:nowrap}
+td{padding:5px 8px;border-top:1px solid var(--line);white-space:nowrap}
 td.kw{font-weight:600}
 th.r,td.r{text-align:right}
 tr.hl td{background:var(--soft)}
@@ -121,6 +122,8 @@ tr.hl td{background:var(--soft)}
     </div>
   </section>
 
+  <div class="spacer"></div>
+
   <section class="row r3">
     <div class="card c7">
       <h2>Top 10 target keywords</h2>
@@ -133,29 +136,3 @@ tr.hl td{background:var(--soft)}
         <tr><td>3</td><td class="kw">tsa liquid rules</td><td class="r">27,100</td><td class="r">2</td><td class="r">10,310</td><td><span class="mini"><i style="width:71.5%"></i></span>71.5%</td></tr>
         <tr><td>4</td><td class="kw">best carry on bag</td><td class="r">18,100</td><td class="r">6</td><td class="r">7,640</td><td><span class="mini"><i style="width:58.3%"></i></span>58.3%</td></tr>
         <tr><td>5</td><td class="kw">luggage sets</td><td class="r">22,200</td><td class="r">9</td><td class="r">6,180</td><td><span class="mini"><i style="width:55.7%"></i></span>55.7%</td></tr>
-        <tr><td>6</td><td class="kw">travel backpack</td><td class="r">14,800</td><td class="r">7</td><td class="r">5,210</td><td><span class="mini"><i style="width:60.1%"></i></span>60.1%</td></tr>
-        <tr><td>7</td><td class="kw">diaper bag backpack</td><td class="r">9,900</td><td class="r">5</td><td class="r">4,470</td><td><span class="mini"><i style="width:63.4%"></i></span>63.4%</td></tr>
-        <tr><td>8</td><td class="kw">compression packing cubes</td><td class="r">8,100</td><td class="r">3</td><td class="r">3,920</td><td><span class="mini"><i style="width:69.8%"></i></span>69.8%</td></tr>
-        <tr><td>9</td><td class="kw">how to pack a carry on</td><td class="r">12,100</td><td class="r">5</td><td class="r">3,650</td><td><span class="mini"><i style="width:73.2%"></i></span>73.2%</td></tr>
-        <tr><td>10</td><td class="kw">hard shell suitcase</td><td class="r">16,500</td><td class="r">11</td><td class="r">3,120</td><td><span class="mini"><i style="width:52.6%"></i></span>52.6%</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="card c5">
-      <div class="fun">
-        <h2>Ecommerce events</h2>
-        <p class="s" style="margin-bottom:8px">Mock GA4 funnel for one tracked list</p>
-        <span class="tag">item_list_name: cube_upsell</span>
-        <div class="f"><div class="top"><code>add_to_cart</code><strong>4,820</strong></div><div class="track"><i style="width:100%"></i></div><div class="step">Baseline</div></div>
-        <div class="f"><div class="top"><code>begin_checkout</code><strong>2,310</strong></div><div class="track"><i style="width:47.9%"></i></div><div class="step">47.9% of add_to_cart</div></div>
-        <div class="f"><div class="top"><code>purchase</code><strong>1,190</strong></div><div class="track"><i style="width:24.7%"></i></div><div class="step">51.5% of begin_checkout, 24.7% of add_to_cart</div></div>
-      </div>
-    </div>
-  </section>
-</main>
-</div>
-<script>
-(function(){var st=document.getElementById('stage');function fit(){var w=window.innerWidth,h=window.innerHeight,s=Math.min(w/1600,h/900);st.style.transform='scale('+s+')';st.style.left=(w-1600*s)/2+'px';st.style.top=(h-900*s)/2+'px'}fit();window.addEventListener('resize',fit)})();
-</script>
-</body>
-</html>
